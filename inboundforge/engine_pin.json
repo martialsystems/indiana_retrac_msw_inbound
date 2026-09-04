@@ -1,0 +1,11 @@
+{
+  "engine": "graphforge",
+  "github": "martialsystems/graphforge",
+  "track": "main",
+  "remote": "origin",
+  "min_version": "0.6.0",
+  "policy": "report_only",
+  "local_candidates": ["~/graphforge"],
+  "require_product_laws": true,
+  "note": "MSW inbound last-year tripwire. Laws that refuse: Stage 0 before live; two answers not averaged; README missing three-sentence lock; restamp of 5800fc3 or 19ac5fa; overwrite of frozen logs/in_live; claim bans. Verify-before-done is the finish gate."
+}

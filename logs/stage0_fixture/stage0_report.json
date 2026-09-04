@@ -1,0 +1,146 @@
+{
+  "stage": "0",
+  "fixture": true,
+  "question": "For municipal solid waste received at Indiana facilities, does last year\u2019s same-origin, same-quarter inbound mix beat a mileage-plus-population split of this facility\u2019s observed quarterly MSW total on held-out 2024?",
+  "contestant": "last_year",
+  "bar": "mileage_plus_population",
+  "lead_ton_col": "Municipal Solid Waste",
+  "ridge": false,
+  "hgb": false,
+  "sklearn_contestant": false,
+  "live_retrac_login": false,
+  "winter_page_hero": false,
+  "xlsx_ok": true,
+  "coords_ok": true,
+  "units": {
+    "skill": "rmse_tons"
+  },
+  "figures": [
+    "scatter.png",
+    "rmse_bars.png"
+  ],
+  "parent_lock": "5800fc3",
+  "parent_citation": {
+    "sha": "5800fc3",
+    "repo": "https://github.com/martialsystems/indiana_retrac_last_year",
+    "intersection_last_year_rmse": 6504.7,
+    "intersection_bar_rmse": 16633.0,
+    "n_intersection": 4370,
+    "origin_total_last_year_rmse": 23313.3,
+    "origin_total_bar_rmse": 0.0
+  },
+  "msw_outbound_lock": "19ac5fa",
+  "msw_outbound_citation": {
+    "sha": "19ac5fa",
+    "repo": "https://github.com/martialsystems/indiana_retrac_msw_only",
+    "intersection_last_year_rmse": 3151.5,
+    "intersection_bar_rmse": 10144.3,
+    "n_intersection": 2572,
+    "n_facilities_j": 108
+  },
+  "gibson_lock": "c89de5b",
+  "n_rows": 44,
+  "n_train": 24,
+  "n_holdout": 12,
+  "n_confirm": 8,
+  "n_origins_i": 2,
+  "n_facilities_j": 1,
+  "n_holdout_only_facilities": 0,
+  "n_holdout_only_origins": 1,
+  "n_gis": 1,
+  "n_centroid": 0,
+  "holdout": {
+    "n_cells": 12,
+    "n_last_year": 8,
+    "n_skip_last_year": 4,
+    "n_new_origin_bar0": 4,
+    "last_year": {
+      "rmse_tons": 0.0,
+      "mae_tons": 0.0
+    },
+    "bar": {
+      "rmse_tons": 17.68301511173031,
+      "mae_tons": 16.013713605584513
+    },
+    "bar_all": {
+      "rmse_tons": 16.836251036413117,
+      "mae_tons": 15.675809070389676,
+      "n": 12
+    },
+    "facility_total": {
+      "last_year_rmse": 15.0,
+      "bar_rmse": 0.0,
+      "n": 4
+    },
+    "last_year_beats_bar": true,
+    "by_facility": [
+      {
+        "facility_id": "01-01",
+        "facility": "North Gate",
+        "how": "gis",
+        "last_year_rmse": 0.0,
+        "bar_rmse": 17.68301511173031,
+        "bar_all_rmse": 16.836251036413117,
+        "n_ly": 8,
+        "n_bar": 8,
+        "n_bar_all": 12,
+        "holdout_tons": 460.0
+      }
+    ]
+  },
+  "confirm": {
+    "n_cells": 8,
+    "n_last_year": 8,
+    "n_skip_last_year": 0,
+    "n_new_origin_bar0": 0,
+    "last_year": {
+      "rmse_tons": 0.0,
+      "mae_tons": 0.0
+    },
+    "bar": {
+      "rmse_tons": 10.011924874421318,
+      "mae_tons": 10.011924874421318
+    },
+    "bar_all": {
+      "rmse_tons": 10.011924874421318,
+      "mae_tons": 10.011924874421318,
+      "n": 8
+    },
+    "facility_total": {
+      "last_year_rmse": 15.0,
+      "bar_rmse": 0.0,
+      "n": 4
+    },
+    "last_year_beats_bar": true,
+    "by_facility": [
+      {
+        "facility_id": "01-01",
+        "facility": "North Gate",
+        "how": "gis",
+        "last_year_rmse": 0.0,
+        "bar_rmse": 10.011924874421318,
+        "bar_all_rmse": 10.011924874421318,
+        "n_ly": 8,
+        "n_bar": 8,
+        "n_bar_all": 8,
+        "holdout_tons": 400.0
+      }
+    ]
+  },
+  "confirm_in_train": false,
+  "confirm_in_j": false,
+  "random_split": false,
+  "train_years": [
+    2021,
+    2022,
+    2023
+  ],
+  "holdout_years": [
+    2024
+  ],
+  "confirm_years": [
+    2025
+  ],
+  "origin_pop_cancels": false,
+  "last_year_beats_bar": true
+}

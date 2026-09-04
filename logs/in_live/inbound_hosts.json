@@ -1,0 +1,112 @@
+[
+  {
+    "facility_id": "49-01",
+    "facility": "South Side Landfill",
+    "gis_type": "Municipal Solid Waste Landfill",
+    "gis_name": "Southside Landfill Incorporated",
+    "how": "county_centroid",
+    "holdout_tons": 663640.18,
+    "last_year_rmse": 7335.102198349199,
+    "bar_rmse": 14417.878861878822,
+    "n_ly": 33
+  },
+  {
+    "facility_id": "32-02",
+    "facility": "Twin Bridges Landfill",
+    "gis_type": "Municipal Solid Waste Landfill",
+    "gis_name": "Twin Bridges Recycling & Disposal Facility",
+    "how": "gis",
+    "holdout_tons": 559420.1,
+    "last_year_rmse": 9161.119580661623,
+    "bar_rmse": 12784.267643263189,
+    "n_ly": 44
+  },
+  {
+    "facility_id": "12-03",
+    "facility": "Walnut Creek Landfill",
+    "gis_type": "Municipal Solid Waste Landfill",
+    "gis_name": "Walnut Creek Landfill",
+    "how": "gis",
+    "holdout_tons": 446339.12,
+    "last_year_rmse": 3704.2109352538964,
+    "bar_rmse": 22206.396388097182,
+    "n_ly": 33
+  },
+  {
+    "facility_id": "73-01",
+    "facility": "Caldwell Landfill",
+    "gis_type": "Municipal Solid Waste Landfill",
+    "gis_name": "Crossroads Eco-Center Landfill",
+    "how": "county_centroid",
+    "holdout_tons": 421370.4,
+    "last_year_rmse": 1955.0992478587311,
+    "bar_rmse": 10941.997492153103,
+    "n_ly": 72
+  },
+  {
+    "facility_id": "02-02",
+    "facility": "National Serv-All Landfill",
+    "gis_type": "Municipal Solid Waste Landfill",
+    "gis_name": "National Serv All Landfill",
+    "how": "gis",
+    "holdout_tons": 418350.7,
+    "last_year_rmse": 1685.33046268133,
+    "bar_rmse": 17717.05234490492,
+    "n_ly": 36
+  },
+  {
+    "facility_id": "71-02",
+    "facility": "Prairie View Recycling and Disposal Facility",
+    "gis_type": "Municipal Solid Waste Landfill",
+    "gis_name": "Prairie View Recycling & Disposal Facility",
+    "how": "county_centroid",
+    "holdout_tons": 414348.9,
+    "last_year_rmse": 8849.100389236033,
+    "bar_rmse": 15423.918876347318,
+    "n_ly": 44
+  },
+  {
+    "facility_id": "91-04",
+    "facility": "Liberty Landfill",
+    "gis_type": "Municipal Solid Waste Landfill",
+    "gis_name": "Liberty Landfill",
+    "how": "gis",
+    "holdout_tons": 397569.21,
+    "last_year_rmse": 2041.393394983926,
+    "bar_rmse": 15303.10593483586,
+    "n_ly": 50
+  },
+  {
+    "facility_id": "68-01",
+    "facility": "Randolph Farms Landfill",
+    "gis_type": "Municipal Solid Waste Landfill",
+    "gis_name": "Randolph Farms Landfill",
+    "how": "gis",
+    "holdout_tons": 387565.7,
+    "last_year_rmse": 1330.750352756496,
+    "bar_rmse": 11951.588365604528,
+    "n_ly": 52
+  },
+  {
+    "facility_id": "56-05",
+    "facility": "Newton County Landfill",
+    "gis_type": "Municipal Solid Waste Landfill",
+    "gis_name": "Newton County Landfill",
+    "how": "gis",
+    "holdout_tons": 378702.73,
+    "last_year_rmse": 3876.9067841495735,
+    "bar_rmse": 32153.158773609808,
+    "n_ly": 20
+  },
+  {
+    "facility_id": "49-13",
+    "facility": "INDIANAPOLIS RESOURCE RECOVERY FACILITY",
+    "gis_type": "Solid Waste Incinerator > = 10 Tons/Day",
+    "gis_name": "Reworld Solutions",
+    "how": "county_centroid",
+    "holdout_tons": 346353.52999999997,
+    "last_year_rmse": 2678.822686771961,
+    "bar_rmse": 1718.9606343772534,
+    "n_ly": 53
+  }
+]
