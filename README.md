@@ -69,3 +69,5 @@ Empty IDEM XLSX, unmatched origin county, missing facility coordinates, missing 
 | [CHECKLIST.md](CHECKLIST.md) | Operator list |
 | `src/inbound/` | MSW inbound join, pop/miles bar, last year, host table, figures |
 | `inboundforge/` | GraphForge pin |
+
+Research index: https://gist.github.com/martialsystems/66b896b0a4a0b8cba2b478aef64312f3
