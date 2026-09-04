@@ -53,7 +53,7 @@ GIBSON_REPO = "https://github.com/martialsystems/indiana_retrac_gibson_origin"
 GIBSON_LOCK = "c89de5b"
 MSW_OUTBOUND_REPO = "https://github.com/martialsystems/indiana_retrac_msw_only"
 MSW_OUTBOUND_LOCK = "19ac5fa"
-SHEET_LOCK = ""
+SHEET_LOCK = "e02bbec"
 
 PARENT_CITATION = {
     "sha": PARENT_LOCK,

@@ -2,7 +2,7 @@
 
 Public GitHub. MIT. Question: For municipal solid waste received at Indiana facilities, does last year’s same-origin, same-quarter inbound mix beat a mileage-plus-population split of this facility’s observed quarterly MSW total on held-out 2024?
 
-Do not restamp `5800fc3`, `c89de5b`, or `19ac5fa`. Do not open this inside Gibson or inside `indiana_retrac_msw_only`. Do not clone Elkhart, Marion, or Lake. Do not score pooled types. `indiana_research_console` stays empty. Stay off Site / `indiana_wx_pages`.
+Live lock `e02bbec`. Do not restamp `5800fc3`, `c89de5b`, or `19ac5fa`. Do not open this inside Gibson or inside `indiana_retrac_msw_only`. Do not clone Elkhart, Marion, or Lake. Do not score pooled types. `indiana_research_console` stays empty. Stay off Site / `indiana_wx_pages`.
 
 Origin population does not cancel. Facility universe is train-era MSW receivers. Origin set I is train-era MSW origins. Confirmation 2025 is out of I. Empty XLSX, unmatched county, missing coordinates, missing CRS, or wrong XLSX SHA: `run_live.py` exit 2. Stage 0 before live. Two figures. Do not overwrite `logs/in_live` after the first clean live write.
 
