@@ -77,7 +77,8 @@ LIVE_SCATTER_SUBTITLE = (
     "Holdout inbound MSW tons. Last year vs mileage-plus-population. Tons of error, not a landfill siting."
 )
 LIVE_BARS_SUBTITLE = (
-    "Holdout RMSE in tons. Largest receiving facilities. Plant error, not a truck path."
+    "Two answers. Do not average. Cell assignment RMSE is last year vs mileage-plus-population. "
+    "Facility-quarter total RMSE is last year vs the bar, which is 0 by construction."
 )
 FIXTURE_SCATTER_SUBTITLE = "Fixture planted last-year inbound persistence. Does not rescue live."
 FIXTURE_BARS_SUBTITLE = "Fixture RMSE. Does not rescue live."

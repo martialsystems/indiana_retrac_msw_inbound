@@ -14,9 +14,9 @@ Holdout n=3,318 cells (2024 Q1 through Q4). Train: 2021 Q1 through 2023 Q4. Conf
 
 Figure 1. Holdout inbound MSW tons. Last year RMSE 3,151.5 vs mileage-plus-population 7,845.3. Tons of error, not a landfill siting.
 
-![Figure 2. Largest-facility RMSE](logs/in_live/rmse_bars.png)
+![Figure 2. Two-answer RMSE](logs/in_live/rmse_bars.png)
 
-Figure 2. Holdout RMSE in tons. Largest receiving facilities. Plant error, not a truck path.
+Figure 2. Two answers. Do not average. Panel A: cell assignment RMSE, last year 3,151.5 vs mileage-plus-population 7,845.3. Panel B: facility-quarter total RMSE, last year 8,844.8 vs bar 0.0.
 
 ## Live skill (held-out quarters)
 

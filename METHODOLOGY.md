@@ -63,7 +63,7 @@ Three results. Do not average the first two. Do not bury the third.
 ## Figures
 
 1. Holdout scatter. Full scale plus zoom if one plant dominates. One file.
-2. RMSE bars for the largest receiving facilities. Caption: plant error, not a truck path.
+2. Two-answer RMSE bars. Panel A: cell assignment. Panel B: facility-quarter totals. Caption: two answers; do not average.
 
 Two figures max.
 

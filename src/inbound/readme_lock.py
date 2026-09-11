@@ -54,8 +54,10 @@ def check_readme(text: str, live: dict[str, Any], *, repo) -> list[str]:
         errors.append("missing scatter figure")
     if "rmse_bars.png" not in text:
         errors.append("missing RMSE bars figure")
-    if "Plant error" not in text and "plant error" not in text:
-        errors.append("missing plant-error caption")
+    if "Two answers" not in text or "Do not average" not in text:
+        errors.append("missing two-answer caption")
+    if "facility-quarter total" not in text.lower():
+        errors.append("missing facility-quarter total caption")
     if "Restricted Waste Site Type I" not in text:
         errors.append("missing Type I line")
     if "indiana_retrac_vermillion" in text.lower():
