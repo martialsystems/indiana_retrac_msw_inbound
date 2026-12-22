@@ -1,6 +1,6 @@
 # Agent notes: indiana_retrac_msw_inbound
 
-Public GitHub. MIT. Question: For municipal solid waste received at Indiana facilities, does last year’s same-origin, same-quarter inbound mix beat a mileage-plus-population split of this facility’s observed quarterly MSW total on held-out 2024?
+Public GitHub. MITNC-1.0. Question: For municipal solid waste received at Indiana facilities, does last year’s same-origin, same-quarter inbound mix beat a mileage-plus-population split of this facility’s observed quarterly MSW total on held-out 2024?
 
 Live lock `e02bbec`. Do not restamp `5800fc3`, `c89de5b`, or `19ac5fa`. Do not open this inside Gibson or inside `indiana_retrac_msw_only`. Do not clone Elkhart, Marion, or Lake. Do not score pooled types. `indiana_research_console` stays empty. Stay off Site / `indiana_wx_pages`.
 
